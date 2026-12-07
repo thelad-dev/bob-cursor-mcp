@@ -12,7 +12,7 @@ Diese Dokumentation beschreibt die Einrichtung und typische Workflows fuer:
 | [einrichtung.md](einrichtung.md) | Installation, Cursor-MCP, Bob-Modi, API-Key |
 | [ibm-i-mcp.md](ibm-i-mcp.md) | ibmi-mcp-Server, Toolsets, Lese-/Schreib-Rechte |
 | [deployment-host.md](deployment-host.md) | Lokaler Betrieb auf `<HOST>` (Startskript, `.env`, YAML-Patches) |
-| [beispiele.md](beispiele.md) | Praxis: Objekt-Recherche (`TASA001F01`), CSV-Erzeugung (`DDSHOPBES.CSV`) |
+| [beispiele.md](beispiele.md) | Praxis: Objekt-Recherche (`MODA001F01`), CSV-Erzeugung (`MYEXPORT.CSV`) |
 
 ## Kurzueberblick
 

@@ -2,7 +2,7 @@
 
 MCP-Server, der [IBM Bob Shell](https://bob.ibm.com/docs/shell) als Tools für Cursor bereitstellt.
 
-**Ausführliche Dokumentation:** [docs/README.md](docs/README.md) — Einrichtung, IBM-i-MCP-Integration, Beispiele (`TASA001F01`, `DDSHOPBES.CSV`).
+**Ausführliche Dokumentation:** [docs/README.md](docs/README.md) - Einrichtung, IBM-i-MCP-Integration, Beispiele (`MODA001F01`, `MYEXPORT.CSV`).
 
 ## Voraussetzungen
 
