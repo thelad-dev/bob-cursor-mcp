@@ -81,3 +81,7 @@ node scripts/smoke-test.mjs
 Cursor Agent → MCP (stdio) → dieser Server → `bob` CLI → IBM Bob Shell
 
 Bob bleibt MCP-**Client**; dieser Server ist die Brücke in die andere Richtung (Cursor → Bob).
+
+## Lizenz
+
+Copyright 2026 thelad-dev. Lizenziert unter der Apache License 2.0, siehe [LICENSE](LICENSE).
