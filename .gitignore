@@ -4,3 +4,7 @@ dist/
 .cursor/mcp.json
 *.log
 .bob/
+
+# Persönliche Ergänzungen zu den Projektregeln
+CLAUDE.local.md
+.cursor/rules/.local/
